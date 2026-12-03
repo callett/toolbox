@@ -220,6 +220,7 @@ var region = City_ValidCheck(obj["regionName"] || obj["region"] || "");
 
 // 兼容 ISP / org
 var isp = ISP_ValidCheck(obj["isp"] || obj["org"] || "");
+isp = isp.replace(/[☆★]/gu, "").trim();
 
 // IP
 var ip = obj["query"] || obj["ip"] || "";
